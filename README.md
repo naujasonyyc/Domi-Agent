@@ -10,7 +10,7 @@ Every module below starts from a real business pain point, explains what the AI 
 
 ---
 
-## �� Enterprise AI Brain — The Core Intelligence Hub
+## Enterprise AI Brain — The Core Intelligence Hub
 
 Your company's SOPs, pricing logic, customer records, and veteran know-how are usually scattered across chat groups, hard drives, and individual heads. The **Enterprise AI Brain** consolidates all of it into one internal system that everyone can tap into anytime.
 
